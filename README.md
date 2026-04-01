@@ -25,5 +25,7 @@ Contribuição
 - Crie branches para novas features e abra pull requests.
 - Siga convenções de commit (ex.: feat:, fix:, docs:).
 
-Licença
-- MIT (exemplo)
+- Licença
+- MIT License (ver LICENSE na raiz). Copyright (c) 2026 ViniciusK-PC
+
+- Documentação detalhada disponível em: docs/DETAILED_README.md
